@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+	--primary: #b88e2f;
+    --secondary: #1d1d1b;
+  --font-family: "Poppins", sans-serif;
+  --second-family: "Montserrat", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1244px;
+    margin:auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--secondary);
+}
+
+body {
+    font-family: var(--font-family);
+}
+
+.btn {
+    display: inline-block;
+    margin: 46px 0 37px 0;
+    padding: 25px 72px;
+    background-color: var(--primary);
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.btn:hover {
+    border: 2px solid var(--primary);
+    background-color: transparent;
+    color: var(--secondary);
+    transition: .3s;
+}
+
+
+/* -------------------------------------------------------------------------- */
+/*                                   Header Starts                           */
+/* -------------------------------------------------------------------------- */
+header {
+  background: #fff;
+  padding: 15px 80px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+    margin: 0 224px 0 96px;
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+.menu {
+    margin: 0 ;
+}
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 48px;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  color: var(--secondary);
+  font-weight: 500;
+}
+
+.menu ul li:hover a {
+  color: var(--primary);
+  font-weight: 600;
+  border-bottom: 2px solid var(--primary);
+}
+
+.shortcuts {
+    margin-left: 158px;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.shortcuts a img {
+    color: var(--secondary);
+}
+/* -------------------------------------------------------------------------- */
+/*                                 Header Ends                                */
+/* -------------------------------------------------------------------------- */
+
+
+/* -------------------------------------------------------------------------- */
+/*                                Main section Starts                         */
+/* -------------------------------------------------------------------------- */
+main {
+    padding: 80px 0;
+    background-image: url(../images/main/bg\ img.png);
+    background-size: cover;
+    background-position: center;  
+    background-repeat: no-repeat; 
+    height: 100vh;       
+    padding: 0 5%;
+
+}
+main .row {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    height:100vh ;
+    align-items: center;
+}
+
+main .containet {
+    position: relative;
+}
+
+.content {
+    margin-left: auto;
+    padding: 62px 0 0 39px;
+    border-radius: 10px;
+    width: 633px;
+    background-color: #FFF3E3;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.content h2 {
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 125%;
+    color: var(--primary);
+}
+
+.content h5 {
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.19em;
+    color: #333;
+}
+
+.content p {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 133%;
+    color: #333;
+}
+/* -------------------------------------------------------------------------- */
+/*                              Main Section Ends                             */
+/* -------------------------------------------------------------------------- */
+
+
+/* -------------------------------------------------------------------------- */
+/*                                Range Section Starts                        */
+/* -------------------------------------------------------------------------- */
+#range {
+    padding: 61px 0;
+}
+
+.title{
+    text-align: center;
+}
+
+#range .row {
+    margin-top: 67px;
+    gap: 32px;
+    justify-content: center;
+}
+
+#range .row .card img {
+    border-radius: 20px;
+    
+}
+
+#range .row .card img:hover {
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    transition: .3s;
+}
+
+#range .row .card p {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    margin-top: 30px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #333;
+}
+/* -------------------------------------------------------------------------- */
+/*                             Range Section Ends                             */
+/* -------------------------------------------------------------------------- */
+
+
+/* -------------------------------------------------------------------------- */
+/*                               Product section Starts                       */
+/* -------------------------------------------------------------------------- */
+#product {
+    padding: 32px 0;
+}
+
+#product .row {
+    display: flex;
+    flex-wrap: nowrap;
+    margin: 0;
+    max-width: 1200px;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+#product .product-card {
+    text-align: left;
+    width: 100%;
+    padding-bottom: 30px;
+    background-color: #f4f5f7;
+    margin: 16px 0 8px 16px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #f4f5f7;
+    border-radius: 20px;
+}
+
+#product .product-card:hover {
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    transition: .15s;
+}
+
+#product .product-card h3 {
+    margin: 16px 0 8px 16px;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--secondary);
+}
+
+#product .product-card p {
+    margin: 16px 0 8px 16px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #999;
+}
+
+#product .product-card .price {
+    margin-top: 8px;
+    display: inline-block;
+    color: var(--secondary);
+}
+
+#product .product-card .price del {
+    margin-left: 8px;
+    color: #999;
+}
+
+#product .button {
+    text-align: center;
+    margin-top: 32px;
+}
+
+.button a {
+    margin: auto;
+    padding: 12px 74px 12px 82px;
+    border: 2px solid var(--primary);
+    background-color: transparent;
+    color: var(--primary);
+}
+
+.button a:hover {
+    background-color: var(--primary);
+    color: #fff;
+    transition: .3s;
+}
+/* -------------------------------------------------------------------------- */
+/*                            Product Section Ends                            */
+/* -------------------------------------------------------------------------- */
